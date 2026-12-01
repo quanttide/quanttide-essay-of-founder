@@ -12,6 +12,10 @@
 
 ## [Unreleased]
 
+### Removed
+
+- 小说方法论两篇迁出至 quanttide-essay-of-fiction：fiction/mutual-secret-crush.md、write/from-reality-to-fiction.md
+
 ### 新增
 
 - `create/ai-image-to-frame.md`：用 AI 生图逼近脑中那一帧——先立骨架再贴肉的六步流程与六条经验，署名量潮创始人、状态定稿；`create/` 为新增集，README、index 与 `myst.yml` 目录同步
